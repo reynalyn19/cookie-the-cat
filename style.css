@@ -23,7 +23,9 @@ body.night-purr {
     --shadow: 0 16px 38px rgba(0, 0, 0, 0.45);
 }
 
-* {
+*,
+*::before,
+*::after {
     box-sizing: border-box;
 }
 

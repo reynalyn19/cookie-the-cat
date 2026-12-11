@@ -183,26 +183,38 @@
                     <img src="cat6.png" alt="Cookie moment in cat6">
                     <figcaption><strong>Snapshot #6</strong><span>Purr mode active</span></figcaption>
                 </figure>
-                <figure class="photo-card" data-gallery-index="6">
-                    <img src="boiled.jpg" alt="Boiled chicken treat for Cookie">
-                    <figcaption><strong>Boiled Chicken</strong><span>Cookie's absolute favorite</span></figcaption>
-                </figure>
-                <figure class="photo-card" data-gallery-index="7">
-                    <img src="cat-food.jpg" alt="Daily cat food for Cookie">
-                    <figcaption><strong>Cat Food</strong><span>Balanced daily meals</span></figcaption>
-                </figure>
-                <figure class="photo-card" data-gallery-index="8">
-                    <img src="milk.webp" alt="Milk treat for Cookie">
-                    <figcaption><strong>Milk &amp; Biberon Roots</strong><span>Sweet bottle-fed memories</span></figcaption>
-                </figure>
-                <figure class="photo-card" data-gallery-index="9">
-                    <img src="toy.jpg" alt="Favorite toy for Cookie">
-                    <figcaption><strong>Favorite Toy</strong><span>Playtime &amp; pounces</span></figcaption>
-                </figure>
-                <figure class="photo-card" data-gallery-index="10">
-                    <img src="cardboard-toy.png" alt="Cardboard box toy for Cookie">
-                    <figcaption><strong>Cardboard Toy</strong><span>Classic cat headquarters</span></figcaption>
-                </figure>
+            </div>
+
+            <div class="gallery-subsection">
+                <h3 class="gallery-row-title">🍗 Food &amp; Milk</h3>
+                <div class="gallery-row-split gallery-row--food">
+                    <figure class="photo-card" data-gallery-index="6">
+                        <img src="boiled.jpg" alt="Boiled chicken treat for Cookie">
+                        <figcaption><strong>Boiled Chicken</strong><span>Cookie's absolute favorite</span></figcaption>
+                    </figure>
+                    <figure class="photo-card" data-gallery-index="7">
+                        <img src="cat-food.jpg" alt="Daily cat food for Cookie">
+                        <figcaption><strong>Cat Food</strong><span>Balanced daily meals</span></figcaption>
+                    </figure>
+                    <figure class="photo-card" data-gallery-index="8">
+                        <img src="milk.webp" alt="Milk treat for Cookie">
+                        <figcaption><strong>Milk &amp; Biberon Roots</strong><span>Sweet bottle-fed memories</span></figcaption>
+                    </figure>
+                </div>
+            </div>
+
+            <div class="gallery-subsection">
+                <h3 class="gallery-row-title">📦 Toys &amp; Playtime</h3>
+                <div class="gallery-row-split gallery-row--toys">
+                    <figure class="photo-card" data-gallery-index="9">
+                        <img src="toy.jpg" alt="Favorite toy for Cookie">
+                        <figcaption><strong>Favorite Toy</strong><span>Playtime &amp; pounces</span></figcaption>
+                    </figure>
+                    <figure class="photo-card" data-gallery-index="10">
+                        <img src="cardboard-toy.png" alt="Cardboard box toy for Cookie">
+                        <figcaption><strong>Cardboard Toy</strong><span>Classic cat headquarters</span></figcaption>
+                    </figure>
+                </div>
             </div>
         </section>
     </main>
@@ -307,7 +319,7 @@
         reveals.forEach((el) => observer.observe(el));
 
         // 4. Lightbox with keyboard navigation
-        const galleryItems = Array.from(document.querySelectorAll(".gallery-grid .photo-card"));
+        const galleryItems = Array.from(document.querySelectorAll("#gallery .photo-card"));
         const lightbox = document.getElementById("lightbox");
         const lightboxImg = document.getElementById("lightbox-img");
         const lightboxCaption = document.getElementById("lightbox-caption");

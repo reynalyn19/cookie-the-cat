@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cookie | European Shorthair</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topbar">
+        <a href="#top" class="brand">
+            <span class="paw-badge" aria-hidden="true">🐾</span>
+            <div>
+                <strong>COOKIE</strong>
+                <small>EUROPEAN SHORTHAIR • MALE</small>
+            </div>
+        </a>
+
+        <nav class="nav-links">
+            <a href="#story">Story</a>
+            <a href="#menu-lab">Food &amp; Purr Lab</a>
+            <a href="#gallery">Gallery</a>
+        </nav>
+
+        <button type="button" id="theme-toggle" class="theme-btn" aria-label="Toggle color theme">
+            🌙 Night Purr
+        </button>
+    </header>
+
+    <section id="top" class="hero">
+        <div class="hero-copy">
+            <span class="pill">BACKYARD RESCUE • BIBERON BABY</span>
+            <h1>Meet Cookie, Our Ever-Purring Little Gentleman</h1>
+            <p>
+                Found as a tiny kitten in our backyard, raised with milk from a baby bottle
+                (<em>biberon</em>), and powered by plain boiled chicken and nonstop purrs.
+            </p>
+            <div class="hero-actions">
+                <a href="#menu-lab" class="btn-primary">Test His Purr Meter</a>
+                <a href="#gallery" class="btn-ghost">Browse Photos</a>
+            </div>
+        </div>
+
+        <figure class="hero-media" data-gallery-index="0">
+            <img src="cat1.jpeg" alt="Cookie the male European Shorthair cat">
+            <figcaption>Cookie • Always ready for snacks &amp; chin scratches</figcaption>
+        </figure>
+    </section>
+
+    <main class="container">
+        <!-- Bento Story Section -->
+        <section id="story" class="section reveal">
+            <div class="section-head">
+                <span class="eyebrow">ORIGIN &amp; PERSONALITY</span>
+                <h2>How Cookie Became Part of the Family</h2>
+            </div>
+
+            <div class="bento-grid">
+                <article class="bento-card bento-wide">
+                    <span class="tag">BACKYARD &amp; BIBERON STORY</span>
+                    <h3>From Backyard Kitten to Bottle-Fed Buddy</h3>
+                    <p>
+                        Cookie first appeared in our backyard when he was still a tiny baby.
+                        We cared for him and fed him milk using a <em>biberon</em> (baby bottle),
+                        helping him grow strong and turning a chance backyard discovery into
+                        everyday family warmth.
+                    </p>
+                </article>
+
+                <article class="bento-card">
+                    <span class="tag">SIGNATURE TRAIT</span>
+                    <h3>The Nonstop Purr Engine</h3>
+                    <div class="purr-wave" aria-hidden="true">
+                        <span></span><span></span><span></span><span></span><span></span>
+                    </div>
+                    <p>
+                        Whether he is relaxing, greeting you, or waiting for food, Cookie
+                        practically always purrs—his calm, cozy trademark.
+                    </p>
+                </article>
+
+                <article class="bento-card">
+                    <span class="tag">BREED &amp; PROFILE</span>
+                    <h3>European Shorthair</h3>
+                    <ul class="stat-list">
+                        <li><strong>Sex:</strong> Male</li>
+                        <li><strong>Breed:</strong> European Shorthair</li>
+                        <li><strong>Top Craving:</strong> Boiled chicken</li>
+                        <li><strong>Play Style:</strong> Toys &amp; boxes</li>
+                    </ul>
+                </article>
+
+                <article class="bento-card bento-wide">
+                    <span class="tag">FAVORITES &amp; PLAYTIME</span>
+                    <h3>Chicken Lover, Toy Chaser &amp; Box Inspector</h3>
+                    <p>
+                        Nothing gets Cookie's attention faster than chicken, paired with his
+                        daily cat food routine, favorite toys, and a trusty cardboard box
+                        fortress.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Interactive Food & Purr Lab -->
+        <section id="menu-lab" class="section reveal">
+            <div class="section-head">
+                <span class="eyebrow">INTERACTIVE WIDGET</span>
+                <h2>Cookie's Food &amp; Purr Lab</h2>
+                <p>Click an action to see how Cookie reacts.</p>
+            </div>
+
+            <div class="lab-panel">
+                <div class="lab-controls">
+                    <button type="button" class="action-chip" data-action="chicken">🍗 Serve Boiled Chicken</button>
+                    <button type="button" class="action-chip" data-action="kibble">🥣 Daily Cat Food</button>
+                    <button type="button" class="action-chip" data-action="biberon">🍼 Warm Milk Treat</button>
+                    <button type="button" class="action-chip" data-action="play">📦 Cardboard &amp; Toy Time</button>
+                </div>
+
+                <div class="meters">
+                    <div class="meter-row">
+                        <div class="meter-label">
+                            <span>Purr Volume</span>
+                            <strong id="purr-value">85%</strong>
+                        </div>
+                        <div class="meter-track">
+                            <div id="purr-bar" class="meter-fill" style="width: 85%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="meter-row">
+                        <div class="meter-label">
+                            <span>Snack Excitement</span>
+                            <strong id="snack-value">90%</strong>
+                        </div>
+                        <div class="meter-track">
+                            <div id="snack-bar" class="meter-fill accent" style="width: 90%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="status-log" class="status-log" aria-live="polite">
+                    Cookie is curling up nearby, purring softly while dreaming of chicken.
+                </div>
+            </div>
+        </section>
+
+        <!-- Photo Gallery -->
+        <section id="gallery" class="section reveal">
+            <div class="section-head">
+                <span class="eyebrow">PHOTO ARCHIVE</span>
+                <h2>Cookie's Moments, Meals &amp; Toys</h2>
+                <p>Click any card to open the lightbox viewer (use Left/Right arrows or Esc).</p>
+            </div>
+
+            <div class="gallery-grid">
+                <figure class="photo-card" data-gallery-index="0">
+                    <img src="cat1.jpeg" alt="Cookie posing in cat1">
+                    <figcaption><strong>Cookie Spotlight</strong><span>Signature pose &amp; purrs</span></figcaption>
+                </figure>
+                <figure class="photo-card" data-gallery-index="1">
+                    <img src="cat2.jpeg" alt="Cookie relaxing in cat2">
+                    <figcaption><strong>Cozy Moments</strong><span>European Shorthair charm</span></figcaption>
+                </figure>
+                <figure class="photo-card" data-gallery-index="2">
+                    <img src="cat3.jpeg" alt="Cookie moment in cat3">
+                    <figcaption><strong>Daily Life</strong><span>Always nearby</span></figcaption>
+                </figure>
+                <figure class="photo-card" data-gallery-index="3">
+                    <img src="cat4.jpeg" alt="Cookie moment in cat4">
+                    <figcaption><strong>Sweet Expression</strong><span>Chin-scratch ready</span></figcaption>
+                </figure>
+                <figure class="photo-card" data-gallery-index="4">
+                    <img src="cat5.png" alt="Cookie moment in cat5">
+                    <figcaption><strong>Snapshot #5</strong><span>Feline personality</span></figcaption>
+                </figure>
+                <figure class="photo-card" data-gallery-index="5">
+                    <img src="cat6.png" alt="Cookie moment in cat6">
+                    <figcaption><strong>Snapshot #6</strong><span>Purr mode active</span></figcaption>
+                </figure>
+                <figure class="photo-card" data-gallery-index="6">
+                    <img src="boiled.jpg" alt="Boiled chicken treat for Cookie">
+                    <figcaption><strong>Boiled Chicken</strong><span>Cookie's absolute favorite</span></figcaption>
+                </figure>
+                <figure class="photo-card" data-gallery-index="7">
+                    <img src="cat-food.jpg" alt="Daily cat food for Cookie">
+                    <figcaption><strong>Cat Food</strong><span>Balanced daily meals</span></figcaption>
+                </figure>
+                <figure class="photo-card" data-gallery-index="8">
+                    <img src="milk.webp" alt="Milk treat for Cookie">
+                    <figcaption><strong>Milk &amp; Biberon Roots</strong><span>Sweet bottle-fed memories</span></figcaption>
+                </figure>
+                <figure class="photo-card" data-gallery-index="9">
+                    <img src="toy.jpg" alt="Favorite toy for Cookie">
+                    <figcaption><strong>Favorite Toy</strong><span>Playtime &amp; pounces</span></figcaption>
+                </figure>
+                <figure class="photo-card" data-gallery-index="10">
+                    <img src="cardboard-toy.png" alt="Cardboard box toy for Cookie">
+                    <figcaption><strong>Cardboard Toy</strong><span>Classic cat headquarters</span></figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+        <div id="lightbox-backdrop" class="lightbox-backdrop"></div>
+        <div class="lightbox-card">
+            <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Close photo">&times;</button>
+            <button type="button" id="lightbox-prev" class="lightbox-nav prev" aria-label="Previous photo">&lsaquo;</button>
+            <img id="lightbox-img" src="" alt="">
+            <button type="button" id="lightbox-next" class="lightbox-nav next" aria-label="Next photo">&rsaquo;</button>
+            <p id="lightbox-caption" class="lightbox-caption"></p>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>Cookie • European Shorthair • Built with HTML, CSS &amp; JavaScript</p>
+    </footer>
+
+    <script>
+        // 1. Theme toggle with localStorage persistence
+        const themeToggle = document.getElementById("theme-toggle");
+        const savedTheme = localStorage.getItem("cookie-theme");
+        if (savedTheme === "night") {
+            document.body.classList.add("night-purr");
+            themeToggle.textContent = "☀️ Warm Cream";
+        }
+
+        themeToggle.addEventListener("click", () => {
+            const isNight = document.body.classList.toggle("night-purr");
+            localStorage.setItem("cookie-theme", isNight ? "night" : "day");
+            themeToggle.textContent = isNight ? "☀️ Warm Cream" : "🌙 Night Purr";
+        });
+
+        // 2. Interactive Food & Purr Lab
+        const purrBar = document.getElementById("purr-bar");
+        const snackBar = document.getElementById("snack-bar");
+        const purrValue = document.getElementById("purr-value");
+        const snackValue = document.getElementById("snack-value");
+        const statusLog = document.getElementById("status-log");
+
+        const responses = {
+            chicken: {
+                purr: 100,
+                snack: 100,
+                msg: "🍗 Boiled chicken unlocked! Cookie's purr motor is at full volume—he never turns down chicken."
+            },
+            kibble: {
+                purr: 90,
+                snack: 85,
+                msg: "🥣 Steady, happy munching! Balanced cat food keeps Cookie energized and purring smoothly."
+            },
+            biberon: {
+                purr: 95,
+                snack: 80,
+                msg: "🍼 Reminds everyone of his tiny backyard days drinking milk from a biberon (use cat-safe milk/treats as appropriate)."
+            },
+            play: {
+                purr: 92,
+                snack: 75,
+                msg: "📦 Cardboard box + toys activated! Quick pounces followed by an immediate purr session."
+            }
+        };
+
+        document.querySelectorAll(".action-chip").forEach((btn) => {
+            btn.addEventListener("click", () => {
+                const key = btn.dataset.action;
+                const item = responses[key];
+                if (!item) return;
+                purrBar.style.width = item.purr + "%";
+                snackBar.style.width = item.snack + "%";
+                purrValue.textContent = item.purr + "%";
+                snackValue.textContent = item.snack + "%";
+                statusLog.textContent = item.msg;
+            });
+        });
+
+        // 3. Scroll reveal using IntersectionObserver
+        const reveals = document.querySelectorAll(".reveal");
+        const observer = new IntersectionObserver(
+            (entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("is-visible");
+                        observer.unobserve(entry.target);
+                    }
+                });
+            },
+            { threshold: 0.12 }
+        );
+        reveals.forEach((el) => observer.observe(el));
+
+        // 4. Lightbox with keyboard navigation
+        const galleryItems = Array.from(document.querySelectorAll(".gallery-grid .photo-card"));
+        const lightbox = document.getElementById("lightbox");
+        const lightboxImg = document.getElementById("lightbox-img");
+        const lightboxCaption = document.getElementById("lightbox-caption");
+        let currentIndex = 0;
+
+        function showPhoto(index) {
+            currentIndex = (index + galleryItems.length) % galleryItems.length;
+            const card = galleryItems[currentIndex];
+            const img = card.querySelector("img");
+            const title = card.querySelector("figcaption strong")?.textContent || img.alt;
+            const sub = card.querySelector("figcaption span")?.textContent || "";
+            lightboxImg.src = img.src;
+            lightboxImg.alt = img.alt;
+            lightboxCaption.textContent = `${title}${sub ? " — " + sub : ""}`;
+        }
+
+        function openLightbox(index) {
+            showPhoto(index);
+            lightbox.classList.add("is-open");
+            lightbox.setAttribute("aria-hidden", "false");
+            document.body.style.overflow = "hidden";
+        }
+
+        function closeLightbox() {
+            lightbox.classList.remove("is-open");
+            lightbox.setAttribute("aria-hidden", "true");
+            document.body.style.overflow = "";
+        }
+
+        galleryItems.forEach((card, i) => {
+            card.addEventListener("click", () => openLightbox(i));
+        });
+
+        document.querySelector(".hero-media")?.addEventListener("click", () => openLightbox(0));
+        document.getElementById("lightbox-close").addEventListener("click", closeLightbox);
+        document.getElementById("lightbox-backdrop").addEventListener("click", closeLightbox);
+        document.getElementById("lightbox-prev").addEventListener("click", () => showPhoto(currentIndex - 1));
+        document.getElementById("lightbox-next").addEventListener("click", () => showPhoto(currentIndex + 1));
+
+        document.addEventListener("keydown", (e) => {
+            if (!lightbox.classList.contains("is-open")) return;
+            if (e.key === "Escape") closeLightbox();
+            if (e.key === "ArrowLeft") showPhoto(currentIndex - 1);
+            if (e.key === "ArrowRight") showPhoto(currentIndex + 1);
+        });
+    </script>
+</body>
+</html>
